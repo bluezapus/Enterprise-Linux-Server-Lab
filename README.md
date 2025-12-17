@@ -60,25 +60,6 @@ The lab consists of three primary nodes:
     - Web Server: `10.10.10.21`
     - Mail Server: `10.10.10.22`
 ---
-# Enterprise Linux Server Lab – Service Overview
-
-## GARUDA-rtr
-- **Firewall (iptables)** → Mengatur trafik antara internet, server, dan client
-- **NAT** → Menghubungkan jaringan internal ke internet
-- **DHCP Relay** → Meneruskan permintaan DHCP dari client ke GARUDA-core
-- **Proxy (Squid)** → Akses HTTP/HTTPS ke internet
-
-## GARUDA-core
-- **DHCP Server** → Memberikan IP dinamis untuk client
-- **DNS Server** → Resolusi nama internal (`garuda.local`)
-- **NTP Server** → Sinkronisasi waktu di seluruh lab
-- **File Server (Samba)** → Berbagi file antar server dan client
-
-## GARUDA-app
-- **Web Server (Nginx + HTTPS)** → Melayani website internal
-- **FTP Server** → File transfer untuk client/internal
-- **SSH Server** → Remote management server
----
 ## Repository Structure
 - **GARUDA-rtr**  
     Router, firewall, NAT, proxy, and DHCP relay configuration  
