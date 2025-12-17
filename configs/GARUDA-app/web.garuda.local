@@ -1,0 +1,12 @@
+# HTTPS SERVER
+server {
+    listen 8080 default_server;
+    server_name web.garuda.local;
+
+    root /var/www/web.garuda.local;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

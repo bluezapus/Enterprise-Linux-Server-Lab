@@ -1,0 +1,30 @@
+// prime the server with knowledge of the root servers
+zone "." {
+	type hint;
+	file "/usr/share/dns/root.hints";
+};
+
+// Internal forward zone
+zone "garuda.local" {
+	type master;
+	file "/etc/bind/db.garuda.local";
+};
+
+// Reverse DNS zone for server network (10.10.10.0/24)
+zone "10.10.10.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.10.10.10";
+};
+
+// Standard RFC1912 zones
+zone "0.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.0";
+};
+
+zone "255.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.255";
+};
+
+

@@ -1,0 +1,19 @@
+;
+; BIND reverse data file for local loopback interface
+;
+$TTL	604800
+@	IN	SOA	ns.garuda.local. root.admin.garuda.local. (
+			      1		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+; Name Server
+@	IN	NS	ns.garuda.local.
+
+; Reverse PTR Records
+1	IN	PTR	router.garuda.local.
+10	IN	PTR	core.garuda.local.
+20	IN	PTR	app.garuda.local.
+21	IN	PTR	www.garuda.local.
+22	IN	MX	mail.garuda.local.	

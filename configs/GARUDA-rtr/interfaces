@@ -1,0 +1,26 @@
+# This file describes the network interfaces available on your system
+# and how to activate them. For more information, see interfaces(5).
+
+source /etc/network/interfaces.d/*
+
+# The loopback network interface
+auto lo
+iface lo inet loopback
+
+auto ens33
+iface ens33 inet dhcp
+
+auto ens34
+iface ens34 inet static
+address 10.10.10.1
+netmask 255.255.255.0
+dns 8.8.8.8
+
+auto ens37
+iface ens37 inet static
+address 192.168.100.1
+netmask 255.255.255.0
+
+# The primary network interface
+#allow-hotplug ens33
+#iface ens33 inet dhcp
