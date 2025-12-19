@@ -1,7 +1,6 @@
 # GARUDA-rtr – Router & Network Gateway
 
-GARUDA-rtr functions as the **primary router and network gateway**  
-within the **Enterprise Linux Server Lab** project.
+GARUDA-rtr functions as the **primary router and network gateway** within the **Enterprise Linux Server Lab** project.
 
 This server is responsible for:
 - Connecting internal networks to the Internet
