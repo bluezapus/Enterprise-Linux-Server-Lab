@@ -77,8 +77,7 @@ This service provides:
 - Client Network: `192.168.100.0/24`
 - Service Port: `3128`
 - Access Scope: Internal network only
-The proxy server accepts requests exclusively from the client network  
-and is not exposed to the public Internet.
+The proxy server accepts requests exclusively from the client network and is not exposed to the public Internet.
 ### Usage Scope
 - Client Network (`192.168.100.0/24`)
 - Used for lab purposes and enterprise network simulation
